@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <!-- == PACKAGE SPECIFIC SECTION == -->
+    <id>ddev</id>
+    <version>REPLACE_DDEV_VERSION</version>
+    <packageSourceUrl>https://github.com/ddev/ddev/tree/main/winpkg/chocolatey</packageSourceUrl>
+    <owners>Randy Fay</owners>
+
+    <title>ddev (Install)</title>
+    <authors>DDEV Foundation</authors>
+    <projectUrl>https://github.com/ddev/ddev</projectUrl>
+    <licenseUrl>https://github.com/ddev/ddev/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <docsUrl>https://docs.ddev.com/en/stable/</docsUrl>
+    <bugTrackerUrl>https://github.com/ddev/ddev/issues</bugTrackerUrl>
+    <tags>ddev drupal TYPO3 backdrop php</tags>
+    <summary>DDEV is a local web development tool optimized for PHP projects and CMSs.</summary>
+    <description>ddev allows developers to use both nginx and apache, and many versions of PHP, with no host configurations. It works for most web apps, but has a bias toward TYPO3 and Drupal and Wordpress.</description>
+    <releaseNotes>See https://github.com/ddev/ddev/releases/tag/vREPLACE_DDEV_VERSION</releaseNotes>
+  <dependencies>
+      <dependency id="ngrok" />
+  </dependencies>
+
+  </metadata>
+  <files>
+    <file src="tools/**" target="tools" />
+  </files>
+
+</package>
