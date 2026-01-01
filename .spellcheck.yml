@@ -1,0 +1,29 @@
+matrix:
+- name: Markdown
+  aspell:
+    lang: en
+    ignore-case: true
+  dictionary:
+    wordlists:
+    - .spellcheckwordlist.txt
+    encoding: utf-8
+  pipeline:
+  - pyspelling.filters.markdown:
+      markdown_extensions:
+      - pymdownx.superfences:
+          disable_indented_code_blocks: true
+  - pyspelling.filters.html:
+      comments: false
+      ignores:
+      - code
+      - pre
+  - pyspelling.filters.url:
+  - pyspelling.filters.context:
+      context_visible_first: true
+      delimiters:
+      # Ignore content between `:`, like `:octicons-file-directory-16:`
+      - open: '(?P<open>:+)'
+        close: '(?P=open)'
+  sources:
+  - 'docs/**/*.md|!docs/content/developers/*|!docs/content/users/topics/version-history.md'
+  default_encoding: utf-8

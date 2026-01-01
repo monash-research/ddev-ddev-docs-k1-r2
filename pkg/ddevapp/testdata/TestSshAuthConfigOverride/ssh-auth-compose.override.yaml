@@ -1,0 +1,4 @@
+services:
+  ddev-ssh-agent:
+    environment:
+    - ANSWER
